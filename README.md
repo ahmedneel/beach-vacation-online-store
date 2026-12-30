@@ -4,7 +4,7 @@ This page tells the story of an online store I'm working on for a US vacation re
 
 ## My role
 
-I work on the store's front end and its user management, using AI-assisted development.
+I work on the store's front end and its user management.
 
 ## What I've worked on
 
